@@ -1,6 +1,6 @@
 ## Development Pulse
 
-> 보고 기간: 2026-12-19 ~ 2026-12-20 · 업데이트 2026-12-20 07:20 KST
+> 보고 기간: 2026-12-20 ~ 2026-12-21 · 업데이트 2026-12-21 07:21 KST
 
 <p align="center">
   <img src="./generated/activity-dashboard.svg" alt="개발 활동 대시보드" width="100%" />
