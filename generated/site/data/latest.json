@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-20T22:21:17.0435794+00:00",
-  "periodStart": "2026-12-19T22:21:15.6652853+00:00",
-  "periodEnd": "2026-12-20T22:21:15.6652853+00:00",
+  "generatedAt": "2026-12-21T22:20:43.9098293+00:00",
+  "periodStart": "2026-12-20T22:20:41.5233276+00:00",
+  "periodEnd": "2026-12-21T22:20:41.5233276+00:00",
   "user": "Odien4180",
   "publicActivity": {
     "activeRepositoryCount": 0,
@@ -21,18 +21,18 @@
     }
   },
   "privateActivity": {
-    "ActiveRepositoryCount": 2,
-    "CommitCount": 3,
-    "PullRequestOpenedCount": 0,
+    "ActiveRepositoryCount": 3,
+    "CommitCount": 0,
+    "PullRequestOpenedCount": 66,
     "PullRequestMergedCount": 0,
-    "PullRequestClosedCount": 0,
+    "PullRequestClosedCount": 5,
     "IssueOpenedCount": 0,
     "IssueClosedCount": 0,
     "ReviewSubmittedCount": 0,
     "ReleasePublishedCount": 0,
     "ActiveDayCount": 1,
-    "LastActivityAt": "2026-12-19T22:21:15.6652853+00:00",
-    "TotalEventCount": 3,
+    "LastActivityAt": "2026-12-21T18:19:50+00:00",
+    "TotalEventCount": 71,
     "HasActivity": true
   },
   "timeZone": "Asia/Seoul"
